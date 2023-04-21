@@ -1,0 +1,2 @@
+Ticketing systems -
+How - They use platforms like Jira Service Management, Zendesk, or ServiceNow to log user-reported issues, categorize and prioritize them, and assign tasks to appropriate team members. They can also track the progress of each ticket, document resolutions, and generate reports for analysis.
